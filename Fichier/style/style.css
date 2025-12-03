@@ -1,0 +1,79 @@
+body 
+{
+	background-image: url("../images/voyages.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1 
+{
+	text-align: center;
+	color: rgb(255, 0, 170);
+}
+
+#titre
+{
+	text-align: center;
+	letter-spacing: 6px;
+	color: blue;
+	background: #fff0f2;
+}
+
+h2
+{
+	text-align: center;
+	color: #18ae48;
+}
+
+h3 
+{
+	text-align: center;
+	color: red;
+}
+
+#sports
+{
+	text-align: left;
+	border-width: 2px;
+	border-style: solid;
+	border-color: red;
+	width: 170px;
+	border-radius: 10px;
+	background-color: lightblue;
+}
+
+a:hover
+{
+	text-transform: uppercase;
+	font-weight: bold;
+	color: blue;
+	background-color: yellow;
+}
+
+.picture
+{
+	text-align: center;
+}
+
+
+.retour
+{
+	color: red;
+}
+
+.jaune
+{
+	color: yellow;
+}
+.vert
+{
+	color: green;
+}
+#position
+{
+	position:absolute;
+	top: 100px;
+	left: 200px;
+}
